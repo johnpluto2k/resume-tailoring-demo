@@ -1,4 +1,8 @@
-# One candidate, two tailored résumés
+# One Page Closer
+
+One Page Closer tailors a one-page résumé to a job posting and checks it against the candidate’s source material with a separate AI reviewer.
+
+## One candidate, two tailored résumés
 
 Sam Rivera's campus help desk job is missing from the résumé on the left. On the right, it's the first job a recruiter sees.
 
